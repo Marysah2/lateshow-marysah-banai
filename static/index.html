@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Restaurants</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1, h2 { color: #333; }
+        ul { list-style-type: none; padding: 0; }
+        li { margin: 10px 0; padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+        button { margin: 5px; padding: 5px 10px; }
+        form { margin: 20px 0; }
+        input, select { margin: 5px; padding: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Pizza Restaurants</h1>
+
+    <h2>Restaurants</h2>
+    <ul id="restaurants-list"></ul>
+
+    <h2>Pizzas</h2>
+    <ul id="pizzas-list"></ul>
+
+    <h2>Add Restaurant Pizza</h2>
+    <form id="add-restaurant-pizza-form">
+        <select id="restaurant-select" required>
+            <option value="">Select Restaurant</option>
+        </select>
+        <select id="pizza-select" required>
+            <option value="">Select Pizza</option>
+        </select>
+        <input type="number" id="price" placeholder="Price" min="1" max="30" required>
+        <button type="submit">Add</button>
+    </form>
+
+    <script src="app.js"></script>
+</body>
+</html>
